@@ -1,0 +1,6 @@
+# ConferaX v3.0 Requirements
+crewai[tools,litellm]
+python-dotenv
+requests
+jinja2
+tavily-python
